@@ -2,14 +2,14 @@
 
 All your Brightspace, Gradescope and Pearson deadlines in one list, on your desktop and your phone.
 
-**Latest version: 1.12.22** · [Download](https://github.com/blossqt/homework-hub-releases/releases/latest)
+**Latest version: 1.12.23** · [Download](https://github.com/blossqt/homework-hub-releases/releases/latest)
 
 ## Install
 
 **Windows**
 
-1. Download `HomeworkHub.exe` from the [latest release](https://github.com/blossqt/homework-hub-releases/releases/latest) and keep it somewhere of your own, such as Documents.
-2. Open it. Windows may say it protected your PC, because the app isn't code-signed. Choose **More info**, then **Run anyway**.
+1. Download [Homework Hub Setup](https://github.com/blossqt/homework-hub-releases/releases/latest/download/HomeworkHub-Setup.exe).
+2. Run Setup and open Homework Hub from the Start menu.
 3. The dashboard opens and Homework Hub sits in the tray. Settings walks you through adding your Brightspace calendar, the browser extension and your phone.
 
 **Android**
